@@ -4,7 +4,7 @@ public class H1_main {
 
 	public static void main(String[] args) {
 
-		int zone = 7;
+		int zone = 6;
 		double price = 0.0;
 
 		switch (zone) {
@@ -13,22 +13,22 @@ public class H1_main {
 			price = 2.0;
 			break;
 		case 2:
-			price = 2.00 + 0.35;
+			price = 2.35;
 			break;
 		case 3:
 		case 4:
-			price = 2.00 + 0.5;
-			price = 2.00 + 0.5;
+			price = 2.85;
 			break;
 		case 5:
-			price = 2.00 + 0.70;
+			price = 3.55;
 			break;
 		default:
 			price = 4.0;
 			break;
 		}
-		 System.out.println("Zone: " + zone);
-	     System.out.println("Preis: " + price + " €");
+		System.out.println("Zone: " + zone);
+		System.out.println("Preis: " + price + "€");
 	}
 
 }
+

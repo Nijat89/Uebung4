@@ -27,7 +27,7 @@ public class H1_main {
 			price = 4.0;
 			break;
 		}
-		 System.out.println("Zonen: " + zone);
+		 System.out.println("Zone: " + zone);
 	     System.out.println("Preis: " + price + " €");
 	}
 
